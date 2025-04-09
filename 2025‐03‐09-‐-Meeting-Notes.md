@@ -14,3 +14,6 @@
   - https://github.com/credebl/platform/pull/1169
   - https://github.com/credebl/platform/pull/1167
 - Planning call for LFDT mentorship program to guide contributors and participants
+
+# Resources
+Good presentation on Wallet Interop by Ajay Jadhav - [Wallet Interop SIG: CREDEBL Project & Roadmap](https://www.youtube.com/watch?v=C2SPV0MEjkI)
